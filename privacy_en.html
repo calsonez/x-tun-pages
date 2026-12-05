@@ -18,32 +18,33 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="lead">Effective 20 October 2026.</p>
+    <p class="lead">Effective 5 December 2026.</p>
 
     <div class="card">
         <p><strong>In short:</strong> X-Tun requires no sign-up and does not collect your name, phone number or email. To give you VPN access, the app sends our server a random device identifier and technical data, and sends usage statistics to AppMetrica (Yandex). We do not keep VPN traffic logs: the sites you visit, DNS queries and traffic content are not stored.</p>
     </div>
 
     <h2>1. Who processes the data</h2>
-    <p>The X-Tun app and the VPN service it connects to are provided by WEL-TECH PLANT LTD (a company registered in Northern Ireland, No. NI662902, 21 Shinn Road, Newry, BT34 1PE, United Kingdom), "we". This policy describes what data is processed when you use the X-Tun app for iOS.</p>
+    <p>The X-Tun app and the VPN service it connects to are provided by WEL-TECH PLANT LTD (a company registered in Northern Ireland, No. NI662902, 21 Shinn Road, Newry, BT34 1PE, United Kingdom), "we". This policy describes what data is processed when you use the X-Tun app for iOS and Android.</p>
 
     <h2>2. Data we process</h2>
     <ul>
-        <li><strong>Device identifier.</strong> On first launch the app creates a random identifier and stores it on the device. It is not linked to your name, phone, email or Apple's advertising identifier. Our server uses it to recognise the device and issue its VPN profile.</li>
+        <li><strong>Device identifier.</strong> On first launch the app creates a random identifier and stores it on the device. It is not linked to your name, phone, email or Apple's advertising identifier. Our server uses it to recognise the device and issue its VPN profile. On Android the system identifier ANDROID_ID is used instead of a random one: it is unique to each app, changes after a factory reset, and is likewise not linked to your personal data or Google's advertising ID.</li>
         <li><strong>Apple DeviceCheck token.</strong> Confirms that the request comes from a genuine Apple device and protects free access from abuse. The token is verified with Apple and contains no personal data.</li>
-        <li><strong>Technical request data:</strong> app version, platform (iOS), the IP address and client information (User-Agent) of requests to our server, and app events (for example, tapping "Connect" and connection errors). Used to operate the service, prevent abuse and investigate failures.</li>
-        <li><strong>App usage statistics.</strong> To find and fix connection problems, the app sends technical events to our servers: launch, connect button taps, the result and duration of connection setup, errors, and the app version. The country and network operator are derived from the request IP address; the IP address itself is not stored with the events (server technical logs keep request addresses for up to 15 days). Events are kept for up to 60 days together with the random device identifier and are then deleted. We do not record traffic content, visited sites or DNS queries.</li>
-        <li><strong>Usage statistics (AppMetrica).</strong> The app sends Yandex's AppMetrica service information about app launches and events (taps, the screen before connecting, errors), device model, iOS and app versions, AppMetrica and vendor identifiers (IDFV), and the IP address, from which AppMetrica derives an approximate region. Precise location and the advertising identifier (IDFA) are not sent. The statistics help us find and fix failures.</li>
+        <li><strong>Google Play Integrity token (Android).</strong> Confirms that the request comes from a genuine Android device and the genuine app, and protects access from abuse. The token is verified with Google and contains no personal data.</li>
+        <li><strong>Technical request data:</strong> app version, platform (iOS or Android), the IP address and client information (User-Agent) of requests to our server, and app events (for example, tapping "Connect" and connection errors). Used to operate the service, prevent abuse and investigate failures.</li>
+        <li><strong>App usage statistics.</strong> To find and fix connection problems, the app sends technical events to our servers: launch, connect button taps, the result and duration of connection setup, errors, and the app version. The country and network operator are derived from the request IP address; the IP address itself is not stored with the events (server technical logs keep request addresses for up to 15 days). Events are kept for up to 60 days together with the device identifier and are then deleted. We do not record traffic content, visited sites or DNS queries.</li>
+        <li><strong>Usage statistics (AppMetrica).</strong> The app sends Yandex's AppMetrica service information about app launches and events (taps, the screen before connecting, errors), device model, operating system and app versions, AppMetrica and vendor identifiers (IDFV on iOS), and the IP address, from which AppMetrica derives an approximate region. On Android, AppMetrica also receives install source information from Google Play (Install Referrer). Precise location and advertising identifiers (IDFA on iOS, Google's advertising ID on Android) are not sent. The statistics help us find and fix failures.</li>
         <li><strong>VPN profile data:</strong> the keys and address needed to establish the VPN connection, and the access expiry date. The profile is created on our server and delivered to the device.</li>
         <li><strong>Activation link.</strong> If you open an activation link we sent you, the one-time code from that link is sent to our server to bind the device to your profile.</li>
     </ul>
-    <p>We <strong>do not collect</strong> precise (GPS) location, contacts, photos, browsing or app history, traffic content, or advertising-tracking data. The app does not use App Tracking Transparency tracking or the advertising identifier (IDFA).</p>
+    <p>We <strong>do not collect</strong> precise (GPS) location, contacts, photos, browsing or app history, traffic content, or advertising-tracking data. The app does not use App Tracking Transparency tracking or advertising identifiers (IDFA on iOS, Google's advertising ID on Android).</p>
 
     <h2>3. VPN traffic</h2>
     <p>Traffic between your device and the VPN server is encrypted. We do not log VPN traffic: we do not store the sites you visit, DNS queries or the content of transmitted data.</p>
 
     <h2>4. Where data is stored</h2>
-    <p>On the device, the identifier, VPN profile and access token are stored in the iOS Keychain. Our server stores the device identifier, VPN profile data, access expiry and technical request logs.</p>
+    <p>On the device, the identifier, VPN profile and access token are stored in the iOS Keychain; on Android, in the app's private storage, which other apps cannot access. Our server stores the device identifier, VPN profile data, access expiry and technical request logs.</p>
 
     <h2>5. Purposes</h2>
     <ul>
@@ -58,6 +59,7 @@
     <p>We do not sell data. Data is shared only with:</p>
     <ul>
         <li><strong>Apple</strong> — the DeviceCheck token, to protect free access from abuse;</li>
+        <li><strong>Google</strong> — the Play Integrity token on Android, to protect access from abuse;</li>
         <li><strong>Yandex (AppMetrica)</strong> — the usage statistics listed in section 2, processed under the <a href="https://yandex.com/legal/appmetrica_termsofuse/">AppMetrica terms</a>;</li>
         <li>authorities, where expressly required by law.</li>
     </ul>
@@ -86,7 +88,7 @@
 
     <p class="meta">IP Geolocation by DB-IP — <a href="https://db-ip.com">https://db-ip.com</a></p>
 
-    <p class="meta">Last updated: 22 November 2026.</p>
+    <p class="meta">Last updated: 5 December 2026.</p>
 
     <footer>© 2026 X-Tun.</footer>
 </div>
