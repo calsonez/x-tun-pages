@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.7",
+  "versionCode": 22,
+  "versionName": "1.0.8",
   "packageName": "com.xtun.app",
-  "url": "https://x-tun.net/downloads/x-tun-1.0.7.apk",
-  "sha256": "46a52ad36850c8b8a5207c997992979cba5588f56e23c0b5e753e96f051108c2",
+  "url": "https://x-tun.net/downloads/x-tun-1.0.8.apk",
+  "sha256": "52e3e63fe865aff1e33d8eee12e0cbf5f68d492dc944fbed133dd7b6763175c2",
   "sizeBytes": 27284907,
-  "notes": "Постоянное уведомление о работе VPN больше не добавляет счётчик на значок x-tun. Оповещения о новых сообщениях сохранились."
+  "notes": "Проверка обновлений теперь в настройках, над пунктом «О приложении». О новых версиях сообщит баннер на главном экране. Его можно скрыть на сутки."
 }
