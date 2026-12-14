@@ -1,39 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>X-Tun — one-tap VPN</title>
-<meta name="description" content="X-Tun — a VPN for iPhone that connects with one tap.">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>x-tun — VPN for Android and iPhone</title>
+<meta name="description" content="Install x-tun on Android or iPhone and tap Connect. No sign-up required.">
+<link rel="stylesheet" href="android-assets/site.css">
+<link rel="icon" href="android-assets/icon.png">
+<link rel="alternate" hreflang="ru" href="index.html">
+<link rel="alternate" hreflang="en" href="index_en.html">
+<link rel="canonical" href="https://x-tun.net/index_en.html">
+<script defer src="android-assets/platform.js"></script>
 </head>
-<body>
-<div class="wrap">
-    <header>
-        <div class="brand">X-Tun</div>
-        <nav>
-            <a href="privacy_en.html">Privacy</a>
-            <a href="terms_en.html">Terms</a>
-            <a href="support_en.html">Support</a>
-        </nav>
-    </header>
-
-    <h1>X-Tun</h1>
-    <p class="lead">A VPN for iPhone that connects with one tap.</p>
-
-    <h2>How it works</h2>
-    <ul>
-        <li>No sign-up: no phone, email or password needed.</li>
-        <li>One button — the app gets its settings and connects by itself.</li>
-        <li>Free: after a short waiting screen the VPN works for 24 hours.</li>
-    </ul>
-
-    <h2>Privacy</h2>
-    <p>We do not log VPN traffic and do not collect your name, phone or email. See the <a href="privacy_en.html">Privacy Policy</a>.</p>
-
-    <p class="lang-switch">Язык:<a href="index.html">Русский</a></p>
-
-    <footer>© 2026 X-Tun · <a href="support_en.html">Support</a> · <a href="licenses.html">Licences</a></footer>
-</div>
+<body class="index">
+<header class="frame bar">
+  <a class="brand" href="index_en.html"><img width="40" height="40" src="android-assets/icon.png" alt="">x-tun</a>
+  <nav aria-label="Navigation">
+    <a class="wide" href="#start">Get started</a>
+    <a class="wide" href="#access">Plans</a>
+    <a class="wide" href="#questions">FAQ</a>
+    <a href="support_en.html">Support</a>
+    <a class="lang" href="index.html" hreflang="ru">Русский</a>
+  </nav>
+</header>
+<main>
+<section class="frame hero" id="download">
+    <div class="intro">
+      <div class="tag"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.3c2.5 2 6 3.1 8 3.4v6.2c-.2 4.4-3.3 7.4-8 9.8-4.7-2.4-7.8-5.4-8-9.8V5.7c2-.3 5.5-1.4 8-3.4Z"/><path d="m8.7 11.8 2.1 2 4.6-4.7"/></svg> One-tap connection</div>
+      <h1>One VPN for<br><em>iPhone and Android</em></h1>
+      <p>Tap Connect. x-tun picks a server and sets up the VPN on your phone.</p>
+      <div class="stores">
+        <div class="store-pair"><a class="badge" data-platform="ios" href="https://apps.apple.com/app/id6786338620" rel="noreferrer"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M17.3 12.5c0-2.1 1.2-3.7 3-4.7a5.7 5.7 0 0 0-4.6-2.4c-1.9-.1-3.3 1.1-4.2 1.1-.8 0-2.1-1.1-3.6-1.1C4.5 5.5 2.3 8.6 2.3 12c0 2.3.8 4.8 2 6.9 1 1.7 2.4 3.9 4 3.9 1.3 0 2-1 3.9-1 1.8 0 2.4 1 3.8 1 1.7 0 3-2.2 3.9-3.7.6-1 1-2 1.3-2.9-2.3-.9-3.9-2.4-3.9-3.7zM16.3.7a5.4 5.4 0 0 0-3.5 1.8 4.9 4.9 0 0 0-1.2 3.4c1.4 0 2.7-.7 3.5-1.7A5.1 5.1 0 0 0 16.3.7z"/></svg><span><small>Download on the</small>App Store</span></a><a class="instructions" href="ios_en.html#install" aria-label="Installation guide for iPhone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1ZM12 6v14"/></svg>Install guide</a></div>
+        <div class="store-pair"><a class="badge" data-platform="android" href="downloads/x-tun-1.0.6-20-947b0c4c.apk" download="x-tun-1.0.6-20-947b0c4c.apk"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4.8 8.1 9m10.4-4.2L15.9 9"/><path d="M1 18.3a11 11 0 0 1 22 0Z" stroke="none" fill="currentColor"/><g stroke="none" fill="#1e1c20"><circle cx="7" cy="14" r="1.1"/><circle cx="17" cy="14" r="1.1"/></g></svg><span><small>Download APK for</small>Android</span></a><a class="instructions" href="android_en.html#install" aria-label="Installation guide for Android"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1ZM12 6v14"/></svg>Install guide</a></div>
+      </div>
+      <ul class="points"><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.6 4.5L19 7"/></svg>No sign-up</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.6 4.5L19 7"/></svg>Card or SBP</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.6 4.5L19 7"/></svg>In-app support</li></ul>
+    </div>
+    <div class="phones">
+      <img alt="x-tun connected on Android" class="screen rear" src="android-assets/connected.jpg" width="1440" height="3120">
+      <div class="iphone">
+          <img class="ios-screen" src="android-assets/iphone.jpg" width="1320" height="2868" alt="x-tun connected on iPhone">
+          <img class="rim" src="android-assets/iphone-frame.webp" width="977" height="2000" alt="">
+        </div>
+    </div>
+</section>
+<section class="frame section" id="start">
+  <h2>Get started</h2>
+  <ol class="steps"><li><div class="step-meta"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M12 6v9m-3-3 3 3 3-3m-4.5 7h3"/></svg><span>01</span></div><h3>Install x-tun</h3><p>Open the App Store on iPhone. On Android, download the APK from this site and open the file.</p></li><li><div class="step-meta"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v10m5.4-6.8a9 9 0 1 1-10.8 0"/></svg><span>02</span></div><h3>Tap Connect</h3><p>If x-tun offers a subscription, choose a duration and a payment method. You can skip payment if you already have access.</p></li><li><div class="step-meta"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.3c2.5 2 6 3.1 8 3.4v6.2c-.2 4.4-3.3 7.4-8 9.8-4.7-2.4-7.8-5.4-8-9.8V5.7c2-.3 5.5-1.4 8-3.4Z"/><path d="m8.7 11.8 2.1 2 4.6-4.7"/></svg><span>03</span></div><h3>Allow the connection</h3><p>When your phone asks for permission to set up the VPN, confirm it. x-tun will pick a server automatically.</p></li></ol>
+</section>
+<section class="frame section" id="access">
+  <div class="plan">
+    <div><p class="kicker">Standard+ plan</p>
+    <h2>x-tun subscription</h2>
+    <p>In the app, open Settings → Subscription. Check the price and expiry date before paying.</p>
+    <p>When you renew, your new period is added to the time left.</p></div>
+    <ul class="rates"><li><span>1 month</span><b>299 ₽</b></li><li><span>3 months</span><b>799 ₽</b></li><li><span>6 months</span><b>1 499 ₽</b></li><li><span>1 year</span><b>2 699 ₽</b></li></ul>
+  </div>
+</section>
+<section class="frame section" id="questions"><h2>Frequently asked questions</h2>
+  <details><summary>Do I need an account?</summary><p>Connecting requires no login, email address or phone number. x-tun recognises your device using an identifier.</p></details>
+  <details><summary>How do I install the APK on Android?</summary><p>Open the APK in Downloads. If Android requests permission to install apps, follow the instructions for your phone. <a href="android_en.html">Installation and file verification →</a></p></details>
+  <details><summary>What if x-tun is unavailable in the App Store?</summary><p>Our video shows how to change your store region and download x-tun. The guide also covers using a separate account. <a href="ios_en.html#install">iPhone video guide →</a></p></details>
+  <details><summary>How do I transfer my subscription?</summary><p>Install x-tun on your new phone. Open your single-use transfer link on it or scan your transfer QR code. If you need a link, contact support.</p></details>
+  <details><summary>How do I update the app?</summary><p>On Android, open Settings → About → Check for updates. Disconnect the VPN to install. On iPhone, open x-tun in the App Store and tap Update if available.</p></details>
+  <details><summary>I paid but my access hasn’t changed. What now?</summary><p>Check your payment history under Subscription. If the payment is processing, do not pay again. Contact in-app support with the payment time. Keep your card details and verification codes private.</p></details>
+  <details><summary>Why won’t my VPN connect?</summary><p>Check that the internet works with the VPN off. If you see Change server in x-tun, tap it and try connecting again. <a href="support_en.html">Support →</a></p></details>
+</section>
+<section class="frame finish" id="get">
+  <h2>Get x-tun</h2><div class="stores">
+        <div class="store-pair"><a class="badge" data-platform="ios" href="https://apps.apple.com/app/id6786338620" rel="noreferrer"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M17.3 12.5c0-2.1 1.2-3.7 3-4.7a5.7 5.7 0 0 0-4.6-2.4c-1.9-.1-3.3 1.1-4.2 1.1-.8 0-2.1-1.1-3.6-1.1C4.5 5.5 2.3 8.6 2.3 12c0 2.3.8 4.8 2 6.9 1 1.7 2.4 3.9 4 3.9 1.3 0 2-1 3.9-1 1.8 0 2.4 1 3.8 1 1.7 0 3-2.2 3.9-3.7.6-1 1-2 1.3-2.9-2.3-.9-3.9-2.4-3.9-3.7zM16.3.7a5.4 5.4 0 0 0-3.5 1.8 4.9 4.9 0 0 0-1.2 3.4c1.4 0 2.7-.7 3.5-1.7A5.1 5.1 0 0 0 16.3.7z"/></svg><span><small>Download on the</small>App Store</span></a><a class="instructions" href="ios_en.html#install" aria-label="Installation guide for iPhone"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1ZM12 6v14"/></svg>Install guide</a></div>
+        <div class="store-pair"><a class="badge" data-platform="android" href="downloads/x-tun-1.0.6-20-947b0c4c.apk" download="x-tun-1.0.6-20-947b0c4c.apk"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 4.8 8.1 9m10.4-4.2L15.9 9"/><path d="M1 18.3a11 11 0 0 1 22 0Z" stroke="none" fill="currentColor"/><g stroke="none" fill="#1e1c20"><circle cx="7" cy="14" r="1.1"/><circle cx="17" cy="14" r="1.1"/></g></svg><span><small>Download APK for</small>Android</span></a><a class="instructions" href="android_en.html#install" aria-label="Installation guide for Android"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1ZM12 6v14"/></svg>Install guide</a></div>
+      </div>
+</section>
+</main>
+<footer class="bar frame">
+ <span>© 2026 x-tun</span>
+ <nav><a href="support_en.html">Support</a><a href="privacy_en.html">Privacy</a><a href="terms_en.html">Terms</a><a href="licenses.html">Licenses</a><a href="mailto:support@x-tun.net">support@x-tun.net</a></nav>
+</footer>
+<div hidden class="dock"></div>
 </body>
 </html>

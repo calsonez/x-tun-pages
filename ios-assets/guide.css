@@ -1,0 +1,89 @@
+/* Video guide on the iPhone page */
+.walkthrough,.how {grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8%}
+.walkthrough {align-items:center;padding-block:38px;position:relative}
+.movie-info {max-width:510px}
+.duration,.to-steps {display:inline-flex;align-items:center;gap:7px;color:var(--accent-text);font-weight:550}
+.duration {border-radius:24px;padding:6px 13px 6px 10px;background:var(--accent-soft);font-size:15px;margin-bottom:16px}
+.duration:hover {background:var(--accent-tint)}
+.how .source {white-space:nowrap}
+.walkthrough h2+p,.how h2+p {max-width:100%;margin:16px 0}
+.to-steps {min-height:44px}
+.to-steps:hover {text-decoration:underline;text-underline-offset:5px}
+.player,.step-shot,.scene-holder {text-align:center}
+.player {position:relative;isolation:isolate}
+.player:before {content:"";position:absolute;inset:10% 3% 15%;z-index:-1;background:radial-gradient(closest-side,var(--accent-tint),transparent)}
+.player .file {display:inline-block;padding:12px 4px 9px;margin-top:3px}
+.recording {position:relative;margin-inline:auto;aspect-ratio:977/2000;width:min(100%,290px,38vh);width:min(100%,290px,38svh);filter:drop-shadow(0 10px 12px #164c7422)}
+.recording:after {content:"";position:absolute;inset:0;background:url(../android-assets/iphone-frame.webp) center/100% 100% no-repeat;pointer-events:none}
+.glass {position:absolute;inset:2.17% 4.95%;background:#000;overflow:hidden;border-radius:16.6% / 7.8%}
+.glass video,.glass img {display:block;width:100%;height:94%;object-fit:contain;object-position:top;background:#000}
+.connected img {height:100%;object-fit:cover}
+.status {height:6%;color:white;display:flex;align-items:center;justify-content:space-between;padding:1% 11% 0;font-weight:650;font-size:clamp(10px,1.5vh,13px)}
+.apple-create .status,.apple-create img {background:white;color:black}
+.play-guide {display:grid;place-items:center;position:absolute;inset:0;margin:auto;width:72px;height:72px;padding:0 0 0 4px;border-radius:50%;color:#0a3654;background:var(--accent);box-shadow:0 0 0 7px #ffffff35,0 8px 26px #0005}
+.play-guide:focus-visible {outline-color:white}
+.how {align-items:stretch}
+.directions {min-width:0}
+.directions fieldset {margin:25px 0 0}
+.how legend {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.how label {width:calc(50% - 5px);margin:0;padding:13px 4px;line-height:1.25;font-size:clamp(14px,1.45vw,16px);text-align:center;border-radius:14px;vertical-align:middle}
+.how label:last-of-type {float:right}
+.how .option:checked+label {background:var(--accent-soft);color:var(--accent-text);box-shadow:inset 0 0 0 1.5px var(--accent)}
+#second:checked~.regional,#region:checked~.separate {display:none}
+.how .method {margin-top:42px}
+.how li:before {font-weight:600;top:-6px}
+.how li.current:before {background:var(--accent-strong);color:white}
+.how li+li {margin-top:50px}
+.step-copy b {color:var(--fg);font-weight:600}
+.step-copy .download {width:fit-content;margin:19px 0 0;font-size:16px;padding:14px 19px}
+.step-copy .example {font-size:15px}
+.address {border:1px solid var(--edge);margin-top:12px;border-radius:16px}
+.address-row {padding:10px 15px;position:relative}
+.address-row+.address-row {border-top:1px solid var(--edge)}
+.address-row span {font-size:13px;display:block;color:var(--sub);padding-right:44px}
+.address-row b {user-select:all;-webkit-user-select:all}
+.address-row button {position:absolute;right:9px;top:50%;transform:translateY(-50%);padding:0;width:44px;height:44px;display:grid;place-items:center}
+.step-shot {margin:22px 0 0 -55px}
+.scene-holder {position:sticky;top:max(18px,calc(50vh - min(145px,19vh)*2.05 - 25px))}
+.scene-label {color:var(--sub);font-size:15px;margin-top:16px}
+.how.wide li {min-height:50vh}
+.how.wide li:last-child {min-height:35vh}
+.how.wide .step-shot {display:none}
+#after h3+p {margin-top:9px}
+#after p+h3 {margin-top:28px}
+#questions details:first-child {border-top:0}
+#questions summary {padding-top:16px}
+#questions details:first-child summary {padding-top:5px}
+@media(min-width:801px) {
+  .how:not(.wide) {display:block}
+  .how:not(.wide) li {display:grid;grid-template-columns:1.3fr 1fr;gap:50px}
+  .how:not(.wide) .step-shot {margin:0}
+}
+@media(max-width:800px) {
+  .walkthrough {padding:22px 0 14px;display:flex;flex-direction:column;gap:0}
+  .movie-info {text-align:center;max-width:480px}
+  .duration {font-size:14px;margin-bottom:9px}
+  .walkthrough h2 {font-size:clamp(26px,6.8vw,33px);max-width:13em}
+  .movie-info h2+p {display:none}
+  .to-steps {font-size:16px;margin:0 0 8px}
+  .player {width:100%}
+  .full {width:min(95%,295px,32vh);width:min(95%,295px,32svh)}
+  .step-shot {margin-left:-43px}
+  .step-shot .recording {width:min(84%,268px,37vh);width:min(84%,268px,37svh)}
+  .how .method {margin-top:33px}
+  .how li+li {margin-top:38px}
+  .how li:before {top:-2px}
+  .how label {font-size:clamp(13px,3.8vw,16px);padding:9px 5px;line-height:1.15;display:inline-flex;align-items:center;justify-content:center;min-height:56px}
+  .how h2+p {margin-bottom:20px}
+  .step-copy .download {width:100%;margin-top:15px}
+}
+@media(max-height:650px) {
+  .full {width:min(90%,235px,31vh)}
+  .walkthrough {padding-top:14px}
+  .play-guide {width:58px;height:58px}
+}
+@media(max-height:500px) and (orientation:landscape) {
+  .walkthrough {display:grid;grid-template-columns:1fr 40%;gap:3%}
+  .full {width:min(85%,36vh)}
+  .player .file {font-size:12px}
+}
