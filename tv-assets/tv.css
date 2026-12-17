@@ -1,0 +1,59 @@
+.tv-cover{background:radial-gradient(ellipse 60% 90% at 72% 48%,#21476d 0%,transparent 84%),#09172b;color:white}
+.tv-cover .bar nav,.tv-cover p,.tv-cover .meta{color:#c1d5ea}
+.tv-cover a:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+.tv-cover .lang{color:white;border-color:#ffffff57}
+.tv-cover .lang:hover{color:#09172b}
+.tv-cover :focus-visible{outline-color:white}
+.tv-cover .hero{grid-template-columns:40% minmax(0,1fr);gap:4%;padding:65px 0 99px}
+.tv-cover h1{font-size:clamp(38px,4.6vw,61px);font-weight:550}
+.tv-cover h1 em{color:#94d7ff;font-weight:550}
+.tv-cover .lead p{max-width:380px}
+.tv-cover .download{background:#94d7ff;color:#071528;width:max-content}
+.tv-cover .download:hover{background:#c2eaff;color:#071528;text-decoration:none}
+.tv-cover .download span{border-color:#193c6060}
+.tv-cover .guide{display:inline-block;font-size:16px;color:#94d7ff;margin-top:23px}
+.set{position:relative;background:linear-gradient(115deg,#515d69,#1b232b 40%,#657687);padding:2px 2px 4px;border-radius:9px;box-shadow:0 23px 38px #01091692;isolation:isolate}
+.set:before,.set:after{content:'';position:absolute;top:99%;width:12%;height:6.5%;background:linear-gradient(#495364,#101a25);clip-path:polygon(70% 0,100% 0,26% 100%,0% 100%);z-index:-1}
+.set:before{left:6%}.set:after{right:6%;transform:scaleX(-1)}
+.set video{width:100%;height:auto;display:block;border:5px solid #070c12;border-radius:7px;background:#081423;aspect-ratio:16/9;object-fit:cover}
+.pause{position:absolute;right:3%;bottom:5%;display:grid;place-items:center;width:36px;height:36px;color:white;border:1px solid #ffffff70;background:#071528b3;border-radius:50%;cursor:pointer}
+.pause:hover{background:#071528}
+.pause[hidden]{display:none}
+.pause::before{content:'';width:5px;height:12px;border-inline:3px solid}
+.pause[aria-pressed=true]::before{width:0;height:0;border:7px solid transparent;border-left:11px solid white;border-right:0;margin-left:3px}
+.tv-steps{padding-block:70px}
+.tv-steps ol{display:grid;grid-template-columns:repeat(3,1fr);gap:4.5%;list-style:none;padding:0;margin:36px 0 0;counter-reset:steps}
+.tv-steps li:before{counter-increment:steps;content:counter(steps);background:#d9edff;color:#145e97;display:grid;place-items:center;border-radius:50%;width:39px;height:39px;font-weight:600;margin-bottom:17px}
+.tv-steps h3{margin-bottom:12px}
+.tv-steps a,.tv-access a,.tv-help a{color:var(--accent-text);text-decoration:underline;text-underline-offset:3px}
+.tv-access{background:#e2f1ff;scroll-margin-top:20px}
+.tv-access p+p{margin-top:14px}
+.tv-access .cabinet{display:inline-flex;align-items:center;gap:12px;background:#0f263f;color:white;text-decoration:none;border-radius:15px;padding:14px 22px;margin-top:23px;font-weight:550}
+.tv-access .cabinet:hover{background:#174b77}
+.tv-help{padding-block:56px 0}
+.tv-help h2{margin-bottom:24px}
+.tv-help summary{font-size:19px;cursor:pointer;justify-content:space-between}
+.tv-help details p{max-width:760px}
+@media(max-width:800px){
+ .tv-cover .hero{padding:26px 0 67px;gap:38px}
+ .tv-cover h1{font-size:clamp(36px,10.5vw,54px)}
+ .tv-cover .set{width:min(100%,600px)}
+ .tv-cover .guide{margin-top:15px}
+ .tv-steps{padding-block:44px}
+ .tv-steps ol{grid-template-columns:1fr;gap:28px;margin-top:26px}
+ .tv-steps li{position:relative;padding-left:52px}
+ .tv-steps li:before{position:absolute;left:0;top:0}
+ .tv-steps h3{margin-bottom:7px}
+ .tv-help{padding-top:40px}
+ .tv-help summary{font-size:17px}
+ .pause{width:30px;height:30px}
+}
+
+.tv-cover .lead p{margin-bottom:14px}
+.tv-cover .access-link{display:block;width:fit-content;color:#a8dbff;font-size:16px;text-decoration:underline;text-underline-offset:4px;margin-bottom:26px}
+.tv-cover .meta{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center}
+.tv-cover .meta b{margin:0}
+.tv-access .cabinet:hover{text-decoration:underline;text-underline-offset:4px}
+.tv-steps li{min-width:0}
+.tv-steps p{font-size:16px}
+@media(max-width:800px){.tv-cover .access-link{margin:0 auto 22px}.tv-cover .meta{justify-content:center}}
