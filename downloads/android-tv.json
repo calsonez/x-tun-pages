@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.15",
+  "versionCode": 30,
+  "versionName": "1.0.16",
   "packageName": "com.xtun.app",
-  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.15.apk",
-  "sha256": "692b34a229a8309487992dd06a39d4c500ea6903d0e2bcec2aa4281b422e5f43",
-  "sizeBytes": 13794015,
-  "notes": "При переключении вкладок сразу выбран первый пункт. Важные сообщения появятся вверху экрана. Нажмите ↑ с первого пункта и ОК, чтобы открыть сообщение."
+  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.16.apk",
+  "sha256": "b0178343b5981da556093d0cec000d5ebc892bbc416f5b3215eaa0b64d8df81a",
+  "sizeBytes": 13800751,
+  "notes": "Добавили push-уведомления. Последнее сообщение можно прочитать в x-tun в течение суток. При недоступности сервера важные объявления загружаются с сайта."
 }
