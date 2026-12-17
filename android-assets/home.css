@@ -1,0 +1,35 @@
+/* Main download links and their installation guides share a single outline. */
+.index .hero h1{font-size:min(4.42vw,54px)}
+.index:lang(en) .hero h1{font-size:min(3.98vw,48px)}
+.index .store-pair{gap:0;border-radius:14px;background:#19181c;color:#fff}
+.index .badge{border-radius:14px 14px 0 0}
+.index .instructions{
+  flex-direction:column;
+  gap:3px;
+  background:#25272f;
+  border:0;
+  border-top:1px solid #ffffff24;
+  border-radius:0 0 14px 14px;
+  text-align:center;
+  padding:9px 4px 10px;
+  min-width:0;
+  color:#e4e9f0;
+  font-size:13px;
+  font-weight:420;
+  letter-spacing:-.01em;
+}
+.index .instructions strong{display:flex;align-items:center;gap:5px;font-size:14px;color:#9cddff;font-weight:580}
+.index .instructions svg{width:16px;height:16px}
+.index .instructions:hover,.index .instructions:active{background:#303e4e;color:#fff}
+.index .instructions:hover strong{color:#c4edff}
+.index .store-pair a:focus-visible{position:relative;z-index:1;outline-color:#9cddff;outline-offset:-4px}
+@media(max-width:800px){
+  .index .hero h1{font-size:min(8.95vw,52px)}
+  .index:lang(en) .hero h1{font-size:min(8vw,48px)}
+  .index .dock .badge{border-radius:14px 0 0 14px}
+  .index .dock .instructions{border-radius:0 14px 14px 0;border-top:0;border-left:1px solid #ffffff24;padding-block:6px}
+}
+@media(max-width:375px){
+  .index .instructions{font-size:12px}
+  .index .instructions strong{font-size:13px}
+}
