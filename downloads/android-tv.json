@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.12",
+  "versionCode": 27,
+  "versionName": "1.0.13",
   "packageName": "com.xtun.app",
-  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.12.apk",
-  "sha256": "cb79520a1b720dd341b8c9459172c79debc49cb4c8e975172526ba69eb7f0baf",
-  "sizeBytes": 13784375,
-  "notes": "Переключайте разделы стрелками. В подписке доступны цены и продление по QR-коду. Проверяйте соединение и обращайтесь в Telegram с файлом логов. Значки цветов теперь показывают свой оттенок."
+  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.13.apk",
+  "sha256": "2155610078128305ae8da1dbbadaefc00c8004489be59aad2be50d9be73166e9",
+  "sizeBytes": 13785575,
+  "notes": "После оплаты x-tun автоматически проверяет платёж и обновляет подписку. Упростили подписи на экране подключения и в настройках."
 }
