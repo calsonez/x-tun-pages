@@ -1,0 +1,9 @@
+{
+  "versionCode": 25,
+  "versionName": "1.0.11",
+  "packageName": "com.xtun.app",
+  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.11.apk",
+  "sha256": "733602200393383792aa14fffc1cc353730090c1cbfe9b3df56e4bd44fc2dacb",
+  "sizeBytes": 13777043,
+  "notes": "В приложении появились помощь, настройки и проверка обновлений. На слабых приставках анимация автоматически упрощается. APK стал почти вдвое меньше."
+}

@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="en" href="tv_en.html">
 <link rel="icon" href="android-assets/icon.png">
 <link rel="stylesheet" href="android-assets/site.css">
-<link rel="stylesheet" href="tv-assets/tv.css">
+<link rel="stylesheet" href="tv-assets/tv.css?v=25">
 <script src="android-assets/copy.js" defer></script>
-<script src="tv-assets/demo.js" defer></script>
+<script src="tv-assets/guide.js" defer></script>
 </head>
 <body>
 <div class="tv-cover">
@@ -21,14 +21,13 @@
   <div class="lead">
     <h1>x-tun для<br><em>Android TV</em></h1>
     <p>Нажмите «Подключить» на пульте. VPN работает только для официального приложения YouTube.</p>
-    <a class="access-link" href="#access">300 минут бесплатно на новом ТВ</a>
-    <a class="download" href="downloads/x-tun-tv-1.0.10.apk" download="x-tun-tv-1.0.10.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать APK <span>27,3 МБ</span></a>
-    <div class="meta">1.0.10 (24) бета <b>·</b> Android TV 8.0+ <b>·</b> Google TV</div>
+    <a class="access-link" href="#access">Первые 5 часов бесплатно</a>
+    <a class="download" href="downloads/x-tun-tv-1.0.11.apk" download="x-tun-tv-1.0.11.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать APK <span>13,8 МБ</span></a>
+    <div class="meta">1.0.11 (25) бета <b>·</b> Android TV 8.0+ <b>·</b> Google TV</div>
     <a href="#install" class="guide">Как установить на телевизор ↓</a>
   </div>
   <div class="set">
-    <video muted playsinline loop preload="none" poster="tv-assets/home.jpg" width="1280" height="720" aria-label="Демонстрация интерфейса x-tun при подключении" src="tv-assets/home.mp4"></video>
-    <button class="pause" type="button" hidden data-play="Запустить анимацию" data-pause="Остановить анимацию"></button>
+    <img src="tv-assets/connected.png" alt="x-tun на Android TV с включённым VPN и кнопкой «Открыть YouTube»" width="1920" height="1080" fetchpriority="high">
   </div>
 </section>
 </div>
@@ -41,22 +40,21 @@
 <section id="access" class="tv-access"><div class="hash frame">
 <h2>Подписка для ТВ</h2>
 <div>
-<p>При первом подключении на новом устройстве вы получаете 300 бесплатных минут. Они отсчитываются с момента подключения, даже если вы выключите VPN. Если уже есть действующая подписка «Базовый», x-tun восстановит её без логина и пароля.</p>
+<p>На новом устройстве первые 5 часов бесплатны. Отсчёт начинается при первом подключении и продолжается, даже если выключить VPN. Если на этом устройстве уже действует подписка «Базовый», x-tun восстановит её автоматически.</p>
 <p>Если появится QR-код, оставьте его на экране. Отсканируйте код телефоном, выберите срок и проверьте цену. После оплаты x-tun сам проверит доступ. Не отправляйте код другим людям.</p>
-<p>Уже купили профиль в кабинете и впервые подключаете его к ТВ? Откройте «Помощь» → «Из кабинета» и выберите «Базовый». Используйте один профиль на одном устройстве.</p>
-<a href="https://x-tunnel.ru/login" class="cabinet" rel="noreferrer">Открыть кабинет ↗</a>
 </div></div></section>
 <section class="frame tv-help"><h2>Частые вопросы</h2>
 <details id="transfer"><summary>Как установить APK на Mi TV Stick без браузера?</summary><p>Скачайте APK на Android-телефон. Подключите телефон и приставку к одной сети Wi-Fi. Передайте файл через приложение для отправки файлов на ТВ, установленное на обоих устройствах. На приставке откройте полученный APK в файловом менеджере. На телевизоре с USB можно использовать флешку.</p></details>
 <details id="devices"><summary>На каких устройствах работает x-tun?</summary><p>Нужен телевизор или приставка с Android TV или Google TV на базе Android 8.0 или новее и официальное приложение YouTube для ТВ. На Samsung с Tizen и LG с webOS понадобится отдельная Android TV-приставка.</p></details>
 <details id="apps"><summary>Какие приложения идут через VPN?</summary><p>Только официальное приложение YouTube для Android TV. Браузер, онлайн-кинотеатры и сторонние клиенты используют обычное подключение.</p></details>
+<details id="updates"><summary>Как обновить приложение на телевизоре?</summary><p>Если у вас версия 1.0.10 или более ранняя, установите новый APK поверх неё. Начиная с версии 1.0.11 x-tun сам проверяет обновления и скачивает их в безлимитной сети. Отключите VPN, выберите «Обновить» и подтвердите установку в Android. Для ручной проверки откройте «Настройки» → «Проверить обновления».</p></details>
 <details id="power"><summary>Как отключить VPN и автозапуск?</summary><p>Откройте x-tun и нажмите «Отключить». Если оставить VPN включённым, после перезагрузки приложение попробует восстановить подключение, пока действует профиль. На некоторых приставках автозапуск ограничен настройками системы.</p></details>
 <details id="tv-data"><summary>Как вернуть подписку после переустановки?</summary><p>Установите APK с этого сайта на том же устройстве, выберите прежнего пользователя Android и нажмите «Подключить». Приложение передаёт серверу идентификатор Android для поиска подписки. Если вы используете Mi TV Stick, подписка привязана к приставке. После сброса настроек или замены устройства идентификатор может измениться. Если доступ не восстановился, перед повторной оплатой обратитесь в поддержку.</p></details>
 <details id="help"><summary>Не вижу профиль или не получается подключиться</summary><p>Проверьте интернет, срок действия профиля «Базовый» и наличие YouTube. Если профиль не появляется, напишите на <a href="mailto:support@x-tun.net">support@x-tun.net</a>. Укажите модель устройства и текст ошибки. Не отправляйте пароль или конфигурацию VPN.</p></details>
 </section>
 <section class="hash frame"><h2>Проверка файла</h2><div><p>Сравните SHA-256 скачанного APK с контрольной суммой ниже. Если они отличаются, не устанавливайте файл.</p>
-  <div class="checksum"><code id="digest" dir="ltr">e4893a0dba17510462815daf76ac354456b5be820743f7fba0fcd8c1ec42de81</code><button hidden id="copy" data-done="Скопировано" data-manual="Выделите и скопируйте код выше" aria-live="polite">Копировать</button></div>
-  <a class="file" href="downloads/x-tun-tv-1.0.10.apk.sha256" download>Скачать .sha256 ↓</a>
+  <div class="checksum"><code id="digest" dir="ltr">733602200393383792aa14fffc1cc353730090c1cbfe9b3df56e4bd44fc2dacb</code><button hidden id="copy" data-done="Скопировано" data-manual="Выделите и скопируйте код выше" aria-live="polite">Копировать</button></div>
+  <a class="file" href="downloads/x-tun-tv-1.0.11.apk.sha256" download>Скачать .sha256 ↓</a>
 </div></section>
 </main>
 <footer class="bar frame"><span>© 2026 x-tun</span><nav><a href="privacy.html">Приватность</a><a href="terms.html">Условия</a><a href="support.html">Поддержка</a><a href="licenses.html">Лицензии</a></nav></footer>

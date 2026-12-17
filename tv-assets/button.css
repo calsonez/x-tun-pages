@@ -1,0 +1,30 @@
+.tv-button {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  width:min(100%,372px);
+  min-height:64px;
+  margin-top:18px;
+  padding:10px 19px;
+  border-radius:14px;
+  background:linear-gradient(110deg,#0e2844,#164c75);
+  color:white;
+  text-align:left;
+  font-size:18px;
+  font-weight:570;
+  letter-spacing:-.025em;
+  line-height:1.2;
+}
+.tv-button svg { color:#9cddff;flex:none }
+.tv-button svg:last-child { margin-left:auto }
+.tv-button small { display:block;font-size:12px;font-weight:460;letter-spacing:0;color:#b4e5ff;margin-bottom:2px }
+.tv-button:hover { background:#16577f;color:white;text-decoration:none }
+.tv-button:focus-visible { outline:3px solid var(--accent-text);outline-offset:4px }
+@media(max-width:800px) {
+  .tv-button { margin-inline:auto }
+  .lead .tv-button { max-width:355px }
+}
+@media(max-width:380px) {
+  .tv-button { padding-inline:12px;gap:9px;font-size:16px }
+  .tv-button svg:first-child { width:29px }
+}
