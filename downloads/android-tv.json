@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.13",
+  "versionCode": 28,
+  "versionName": "1.0.14",
   "packageName": "com.xtun.app",
-  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.13.apk",
-  "sha256": "2155610078128305ae8da1dbbadaefc00c8004489be59aad2be50d9be73166e9",
-  "sizeBytes": 13785575,
-  "notes": "После оплаты x-tun автоматически проверяет платёж и обновляет подписку. Упростили подписи на экране подключения и в настройках."
+  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.14.apk",
+  "sha256": "68f7ae906e93b3d92dcd5608529cc0513aa213c9e31864e284cb167721437f49",
+  "sizeBytes": 13783111,
+  "notes": "Стрелки ← и → переключают вкладки по кругу. Стрелки ↑ и ↓ перемещают фокус между кнопками. Вкладка сохраняет выбранный цвет без белой рамки."
 }
