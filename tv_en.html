@@ -20,10 +20,10 @@
 <section class="frame hero">
   <div class="lead">
     <h1>x-tun for<br><em>Android TV</em></h1>
-    <p>VPN for the official YouTube app. Other apps on your TV keep using your regular connection.</p>
-    <a class="access-link" href="#access">Requires a Basic profile</a>
-    <a class="download" href="downloads/x-tun-tv-1.0.9.apk" download="x-tun-tv-1.0.9.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK <span>27.3 MB</span></a>
-    <div class="meta">1.0.9 (23) beta <b>·</b> Android TV 8.0+ <b>·</b> Google TV</div>
+    <p>Press Connect on your remote. Only the official YouTube app uses the VPN.</p>
+    <a class="access-link" href="#access">300 free minutes on a new TV</a>
+    <a class="download" href="downloads/x-tun-tv-1.0.10.apk" download="x-tun-tv-1.0.10.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK <span>27.3 MB</span></a>
+    <div class="meta">1.0.10 (24) beta <b>·</b> Android TV 8.0+ <b>·</b> Google TV</div>
     <a href="#install" class="guide">Install on your TV ↓</a>
   </div>
   <div class="set">
@@ -36,14 +36,14 @@
 <section id="install" class="frame tv-steps"><h2>Install on your TV</h2><ol>
 <li><h3>Download the APK</h3><p>Open <b>x-tun.net/tv</b> in a browser on your TV or streaming stick and select Download APK. Without a browser, <a href="#transfer">transfer it from your phone</a>.</p></li>
 <li><h3>Install x-tun</h3><p>Open the downloaded file. If Android asks, allow your browser or file manager to install apps. Turn that permission off again after installation.</p></li>
-<li><h3>Connect YouTube</h3><p>Open x-tun and select «Подключить» (Connect). Sign in and choose a <a href="#access">Basic profile</a>. Approve the Android VPN prompt and select «Открыть YouTube» (Open YouTube).</p></li>
+<li><h3>Press Connect</h3><p>Open x-tun and press OK on «Подключить» (Connect). The app checks your <a href="#access">subscription</a>. Approve the Android VPN prompt, then select «Открыть YouTube» (Open YouTube).</p></li>
 </ol></section>
 <section id="access" class="tv-access"><div class="hash frame">
-<h2>Basic profile</h2>
+<h2>TV subscription</h2>
 <div>
-<p>Use an active Basic («Базовый») profile from your X-Tunnel account. If you already have one, sign in on the TV with your phone number or email and password. Use each profile on one device at a time.</p>
-<p>First, make sure the official YouTube app supports your TV or streaming stick.</p>
-<p>To get a profile, open your account on your phone and choose Basic for 1, 3, 6 or 12 months. Check the price before paying. Then sign in on the TV.</p>
+<p>Your first connection on a new device starts a one-time 300-minute trial. The timer keeps running when you disconnect. If this TV has an active Basic subscription, x-tun restores it without a username or password.</p>
+<p>If a QR code appears, leave it on screen. Scan it with your phone, choose a subscription period and check the price. After payment, x-tun checks access automatically. Keep the QR code private.</p>
+<p>Already purchased a profile in your account? To link it to this TV for the first time, choose «Помощь» (Help) → «Из кабинета» (From account) and select «Базовый» (Basic). Use one profile per device.</p>
 <a href="https://x-tunnel.ru/login" class="cabinet" rel="noreferrer">Open account ↗</a>
 </div></div></section>
 <section class="frame tv-help"><h2>Frequently asked questions</h2>
@@ -51,12 +51,12 @@
 <details id="devices"><summary>Which devices are supported?</summary><p>You need Android TV or Google TV running Android 8.0 or later and the official YouTube app for Android TV. For Samsung Tizen or LG webOS, connect a separate Android TV device. The interface is in Russian.</p></details>
 <details id="apps"><summary>Which apps use the VPN?</summary><p>Only the official YouTube app for Android TV. Browsers, other streaming apps and third-party clients use your regular connection.</p></details>
 <details id="power"><summary>How do I stop automatic reconnection?</summary><p>Open x-tun and select «Отключить» (Disconnect). If left on, x-tun tries to reconnect after restart while the profile is active. Some devices restrict background startup.</p></details>
-<details id="tv-data"><summary>What data is used to sign in on TV?</summary><p>The TV app sends your phone number or email and your password to the account service over HTTPS. The app does not save the password on your TV. The service links your device ID to the selected profile. The TV stores the device token, expiry date and VPN configuration. The QR code opens this page and contains no sign-in information.</p></details>
+<details id="tv-data"><summary>How do I restore a subscription after reinstalling?</summary><p>Install the APK from this site on the same device, use the same Android user and press Connect. The app sends an Android identifier to the server to find your subscription. On Mi TV Stick, the subscription follows the stick. A factory reset or device change may change this identifier. If you still do not have access, contact support before paying again.</p></details>
 <details id="help"><summary>My profile is missing or the connection fails</summary><p>Check your internet connection, your Basic profile expiry date and the YouTube installation. If you still need help, email <a href="mailto:support@x-tun.net">support@x-tun.net</a> with the device model and the error message. Keep your password and VPN configuration private.</p></details>
 </section>
 <section class="hash frame"><h2>Verify your download</h2><div><p>Compare the SHA-256 hash of your APK with the value below. If they differ, do not install the file.</p>
-  <div class="checksum"><code id="digest" dir="ltr">a057a71690ace4d880ceb2863ccdeff18a5ad7fda30d34d485b3809d1f9607c8</code><button hidden id="copy" data-done="Copied" data-manual="Select and copy the code above" aria-live="polite">Copy</button></div>
-  <a class="file" href="downloads/x-tun-tv-1.0.9.apk.sha256" download>Download .sha256 ↓</a>
+  <div class="checksum"><code id="digest" dir="ltr">e4893a0dba17510462815daf76ac354456b5be820743f7fba0fcd8c1ec42de81</code><button hidden id="copy" data-done="Copied" data-manual="Select and copy the code above" aria-live="polite">Copy</button></div>
+  <a class="file" href="downloads/x-tun-tv-1.0.10.apk.sha256" download>Download .sha256 ↓</a>
 </div></section>
 </main>
 <footer class="bar frame"><span>© 2026 x-tun</span><nav><a href="privacy_en.html">Privacy</a><a href="terms_en.html">Terms</a><a href="support_en.html">Support</a><a href="licenses.html">Licenses</a></nav></footer>
