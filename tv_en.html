@@ -8,22 +8,22 @@
 <link rel="canonical" href="https://x-tun.net/tv_en">
 <link rel="alternate" hreflang="ru" href="tv.html">
 <link rel="alternate" hreflang="en" href="tv_en.html">
-<link rel="icon" href="android-assets/icon.png">
+<link rel="icon" href="tv-assets/icon-96.png">
 <link rel="stylesheet" href="android-assets/site.css">
-<link rel="stylesheet" href="tv-assets/tv.css?v=front1">
+<link rel="stylesheet" href="tv-assets/tv.css?v=install2">
 <script src="android-assets/copy.js" defer></script>
-<script src="tv-assets/guide.js" defer></script>
+<script src="tv-assets/guide.js?v=install2" defer></script>
 </head>
 <body>
 <div class="room-scene">
-  <div class="room-frame">
-    <img class="room" src="tv-assets/room-front.jpg" width="1672" height="941" fetchpriority="high" alt="">
-    <img class="tv-display" src="tv-assets/connected.png?v=26" width="1920" height="1080" fetchpriority="high"
-         alt="x-tun on the living room TV with VPN connected for YouTube.">
-  </div>
+  <picture class="room-frame" role="img" aria-label="x-tun on the living room TV with VPN connected for YouTube.">
+    <source type="image/webp" media="(max-width: 600px)" srcset="tv-assets/living-840.webp 840w, tv-assets/living-1280.webp 1280w" sizes="151vw">
+    <source type="image/webp" media="(min-width: 601px)" srcset="tv-assets/living-1280.webp 1280w, tv-assets/living-1680.webp 1680w, tv-assets/living-2400.webp 2400w" sizes="(max-width: 800px) 1060px, 100vw">
+    <img class="room" src="tv-assets/living.jpg" width="1440" height="810" alt="" fetchpriority="high">
+  </picture>
 </div>
 <div class="tv-cover">
-<header class="bar frame"><a href="index_en.html" class="brand"><img src="android-assets/icon.png" width="40" height="40" alt="">x-tun</a><nav aria-label="Navigation"><a href="android_en.html">Android</a><a href="ios_en.html">iPhone</a><a href="support_en.html">Support</a><a class="lang" href="tv.html" hreflang="ru">Русский</a></nav></header>
+<header class="bar frame"><a href="index_en.html" class="brand"><img src="tv-assets/icon-96.png" width="40" height="40" alt="">x-tun</a><nav aria-label="Navigation"><a href="android_en.html">Android</a><a href="ios_en.html">iPhone</a><a href="support_en.html">Support</a><a class="lang" href="tv.html" hreflang="ru">Русский</a></nav></header>
 <section class="frame hero">
   <div class="lead">
     <h1>x-tun for <em>Android TV</em></h1>
@@ -36,11 +36,63 @@
 </section>
 </div>
 <main>
-<section id="install" class="frame tv-steps"><h2>Install on your TV</h2><ol>
-<li><h3>Download the APK</h3><p>Open <b>x-tun.net/tv</b> in a browser on your TV or streaming stick and select Download APK. Without a browser, <a href="#transfer">transfer it from your phone</a>.</p></li>
-<li><h3>Install x-tun</h3><p>Open the downloaded file. If Android asks, allow your browser or file manager to install apps. Turn that permission off again after installation.</p></li>
-<li><h3>Press Connect</h3><p>Open x-tun and press OK on «Подключить» (Connect). The app checks your <a href="#access">subscription</a>. Approve the Android VPN prompt, then select «Открыть YouTube» (Open YouTube).</p></li>
-</ol></section>
+<section class="frame tv-steps" id="install" aria-labelledby="install-title">
+  <h2 id="install-title">Install x-tun on your TV</h2>
+  <div class="route-intro">
+    <p>Choose how to get the installation file onto your TV or streaming stick.</p>
+    <a href="#devices">Is my TV supported?</a>
+  </div>
+  <nav class="method-picker" aria-label="Installation method">
+    <a href="#from-tv"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2.5"/><path d="M8 21h8M2 9h20M6 6.5h.1m3 0h.1"/></svg><span><strong>On TV</strong><small>TV browser</small></span></a>
+    <a href="#from-phone"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.7"/><path d="M10 5h4m-3 14h2"/></svg><span><strong>Phone</strong><small>Android & Wi-Fi</small></span></a>
+    <a href="#from-usb"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9V2h8v7M10.5 5v1m3-1v1M6 9h12v9a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4zM11 18h2"/></svg><span><strong>USB drive</strong><small>TV with USB port</small></span></a>
+  </nav>
+  <div class="walkthrough">
+    <div class="routes">
+      <section id="from-tv" class="method">
+        <h3>TV browser</h3>
+        <ol>
+          <li><h4>Open the site on your TV</h4><p>In the address bar of the TV browser, enter <span class="tv-url"><bdi>x-tun.net/tv_en</bdi><button type="button" hidden class="copy-address" aria-label="Copy TV address" data-copied="Copied"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg></button><span role="status"></span></span></p></li>
+          <li><h4>Download the file</h4><p>Select “<a href="downloads/x-tun-tv-1.0.18.apk" download="x-tun-tv-1.0.18.apk">Download APK</a>” on this page and wait for the download to finish.</p></li>
+          <li><h4>Install x-tun</h4><p>Open Downloads in the TV browser, select the x-tun .apk file and choose Install.</p></li>
+        </ol>
+        <p class="route-note">No browser on your Mi TV Stick? <a href="#from-phone">Send the APK from your phone</a>.</p>
+      </section>
+      <section id="from-phone" class="method">
+        <h3>Android phone</h3>
+        <ol>
+          <li><h4>Set up both devices</h4><p>Connect the Android phone and TV to the same Wi-Fi network. Install <a href="https://play.google.com/store/apps/details?id=com.yablio.sendfilestotv" target="_blank" rel="noopener noreferrer">Send Files to TV</a> on both devices.</p></li>
+          <li><h4>Get the APK on your phone</h4><p>Save the file without installing it on your phone.</p><a class="get-tv" href="downloads/x-tun-tv-1.0.18.apk" download="x-tun-tv-1.0.18.apk"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download TV APK</a><p class="phone-code"><img src="tv-assets/tv_en-phone.svg" alt="" width="111" height="111" loading="lazy" decoding="async"><span>Scan with your Android phone to open these steps on it.</span></p></li>
+          <li><h4>Send the file to your TV</h4><p>In Send Files to TV, select <b>Receive</b> on the TV. Tap <b>Send</b> on the phone, select the APK in Downloads and choose your TV.</p></li>
+          <li><h4>Open the APK on the TV</h4><p>Select the received file and choose Install. If it doesn’t open, use a file manager on the TV to find it in the Download folder.</p></li>
+        </ol>
+        <p class="route-note">Using an iPhone? Try the <a href="#from-tv">TV browser</a> or a <a href="#from-usb">USB drive</a>.</p>
+      </section>
+      <section id="from-usb" class="method">
+        <h3>USB drive</h3>
+        <ol>
+          <li><h4>Download the APK on a computer</h4><p>Copy the file to a USB drive and eject it safely.</p><a class="get-tv" href="downloads/x-tun-tv-1.0.18.apk" download="x-tun-tv-1.0.18.apk"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download TV APK</a></li>
+          <li><h4>Plug in the drive</h4><p>Use the USB port on the device running Android TV. If you use a TV box, plug the drive into the box itself.</p></li>
+          <li><h4>Install the app</h4><p>In a TV file manager, open the USB drive, select the x-tun .apk file and choose Install.</p></li>
+        </ol>
+        <p class="route-note">No USB port? <a href="#from-phone">Transfer the file over Wi-Fi</a>.</p>
+      </section>
+      <details class="install-help" id="permission">
+        <summary>Android blocking installation?</summary>
+        <p>Choose Settings in the prompt. Allow installation only for the app that opened your APK from x-tun.net. Return to the file, choose Install, then turn that permission off again.</p>
+      </details>
+    </div>
+    <aside class="first-launch">
+      <h3>First connection</h3>
+      <picture>
+        <source type="image/webp" srcset="tv-assets/start.webp">
+        <img src="tv-assets/start.jpg" width="960" height="540" alt="x-tun with the Connect button selected" loading="lazy" fetchpriority="low" decoding="async">
+      </picture>
+      <p>Open x-tun on the TV. Select «Подключить» (Connect), press <kbd>OK</kbd> on your remote and approve the Android VPN request.</p>
+      <p>When you see <strong>«VPN включён»</strong> (VPN on), choose «Открыть YouTube» (Open YouTube).</p>
+    </aside>
+  </div>
+</section>
 <section id="access" class="tv-access"><div class="hash frame">
 <h2>TV subscription</h2>
 <div>
@@ -48,7 +100,7 @@
 <p>To renew, open Settings → Subscription → Pay by QR code. After expiry, Connect also displays the code. Leave it on screen. Scan it with your phone, choose a subscription period and check the price. Once payment is confirmed, x-tun automatically updates your subscription. There is no need to keep pressing Check. Keep the QR code private.</p>
 </div></div></section>
 <section class="frame tv-help"><h2>Frequently asked questions</h2>
-<details id="transfer"><summary>Can I install it on Mi TV Stick without a browser?</summary><p>Download the APK on your Android phone and connect both devices to the same Wi-Fi network. Use a file transfer app installed on both devices to send the file. Open it in a file manager on the stick. A USB drive also works on TVs with a USB port.</p></details>
+<details id="transfer"><summary>Can I install it on Mi TV Stick without a browser?</summary><p>Connect your streaming stick and Android phone to the same Wi-Fi network. <a href="#from-phone">See the phone transfer steps →</a></p></details>
 <details id="devices"><summary>Which devices are supported?</summary><p>You need Android TV or Google TV running Android 8.0 or later and the official YouTube app for Android TV. For Samsung Tizen or LG webOS, connect a separate Android TV device. The interface is in Russian.</p></details>
 <details id="apps"><summary>Which apps use the VPN?</summary><p>Only the official YouTube app for Android TV. Browsers, other streaming apps and third-party clients use your regular connection.</p></details>
 <details id="updates"><summary>How do I update x-tun on my TV?</summary><p>On version 1.0.10 or earlier, install the new APK over the current app. Starting with version 1.0.11, x-tun automatically checks for updates and downloads them on unmetered networks. Disconnect the VPN, select Update and confirm installation in Android. To check manually, choose «Настройки» (Settings) → «Проверить обновления» (Check for updates).</p></details>
