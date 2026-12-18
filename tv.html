@@ -10,24 +10,29 @@
 <link rel="alternate" hreflang="en" href="tv_en.html">
 <link rel="icon" href="android-assets/icon.png">
 <link rel="stylesheet" href="android-assets/site.css">
-<link rel="stylesheet" href="tv-assets/tv.css?v=25">
+<link rel="stylesheet" href="tv-assets/tv.css?v=room1">
 <script src="android-assets/copy.js" defer></script>
 <script src="tv-assets/guide.js" defer></script>
 </head>
 <body>
+<picture>
+  <source media="(max-width: 800px)" srcset="tv-assets/room-small.jpg">
+  <img class="room" src="tv-assets/room.jpg"
+     srcset="tv-assets/room-small.jpg 1600w, tv-assets/room.jpg 3000w"
+     sizes="(max-width: 1050px) 1050px, 100vw"
+     width="3000" height="2000" fetchpriority="high"
+     alt="Гостиная с телевизором на стене. В x-tun включён VPN для YouTube.">
+</picture>
 <div class="tv-cover">
 <header class="bar frame"><a href="index.html" class="brand"><img src="android-assets/icon.png" width="40" height="40" alt="">x-tun</a><nav aria-label="Навигация"><a href="android.html">Android</a><a href="ios.html">iPhone</a><a href="support.html">Поддержка</a><a class="lang" href="tv_en.html" hreflang="en">English</a></nav></header>
 <section class="frame hero">
   <div class="lead">
-    <h1>x-tun для<br><em>Android TV</em></h1>
+    <h1>x-tun для <em>Android TV</em></h1>
     <p>Нажмите «Подключить» на пульте. VPN работает только для официального приложения YouTube.</p>
     <a class="access-link" href="#access">Первые 5 часов бесплатно</a>
     <a class="download" href="downloads/x-tun-tv-1.0.18.apk" download="x-tun-tv-1.0.18.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать APK <span>14,1 МБ</span></a>
     <div class="meta">1.0.18 (32) <b>·</b> Android TV 8.0+ <b>·</b> Google TV</div>
     <a href="#install" class="guide">Как установить на телевизор ↓</a>
-  </div>
-  <div class="set">
-    <img src="tv-assets/connected.png?v=26" alt="x-tun на Android TV с включённым VPN и кнопкой «Открыть YouTube»" width="1920" height="1080" fetchpriority="high">
   </div>
 </section>
 </div>
