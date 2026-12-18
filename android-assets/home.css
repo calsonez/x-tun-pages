@@ -50,45 +50,12 @@
   inset:-20% -4% -10% -10%;
   background:radial-gradient(ellipse closest-side,#badfff 0%,#d8ecfe 64%,transparent 100%);
 }
-.devices::after{
-  content:"";
-  position:absolute;
-  z-index:-1;
-  top:76%;
-  left:0;
-  width:88%;
-  height:10%;
-  background:radial-gradient(ellipse closest-side,#142d4840,transparent);
-}
 .devices .set{
-  position:relative;
-  isolation:isolate;
-  width:85%;
-  background:linear-gradient(115deg,#515d69,#1b232b 40%,#657687);
-  border-radius:6px;
-  padding:1px 1px 3px;
-  box-shadow:0 18px 32px -8px #11305438,0 4px 8px -3px #12375d30;
-}
-.devices .set img{
   display:block;
-  width:100%;
-  height:auto;
-  background:#081423;
-  border:clamp(2px,.35vw,5px) solid #070c12;
-  border-radius:5px;
+  width:85%;
+  filter:drop-shadow(0 12px 10px #11305438);
 }
-.devices .set::before,.devices .set::after{
-  content:"";
-  position:absolute;
-  top:99%;
-  width:12%;
-  height:6.5%;
-  background:linear-gradient(#495364,#101a25);
-  clip-path:polygon(70% 0,100% 0,26% 100%,0% 100%);
-  z-index:-1;
-}
-.devices .set::before{left:6%}
-.devices .set::after{right:6%;transform:scaleX(-1)}
+.devices .set img{display:block;width:100%;height:auto}
 .devices .iphone{
   width:23%;
   top:auto;

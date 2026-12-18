@@ -7,11 +7,12 @@
 <meta name="description" content="Установите x-tun на iPhone, Android или Android TV и нажмите «Подключить». Регистрация не нужна.">
 <link rel="stylesheet" href="android-assets/site.css">
 <link rel="stylesheet" href="tv-assets/button.css">
-<link rel="stylesheet" href="android-assets/home.css?v=tv1">
+<link rel="stylesheet" href="android-assets/home.css?v=stand1">
 <link rel="icon" href="android-assets/icon.png">
 <link rel="alternate" hreflang="ru" href="index.html">
 <link rel="alternate" hreflang="en" href="index_en.html">
 <link rel="canonical" href="https://x-tun.net/">
+<script defer src="tv-assets/media.js?v=stand1"></script>
 <script defer src="android-assets/platform.js"></script>
 </head>
 <body class="index">
@@ -43,9 +44,10 @@
       <ul class="points"><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.6 4.5L19 7"/></svg>Без регистрации</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.6 4.5L19 7"/></svg>СБП и карты</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.6 4.5L19 7"/></svg>Поддержка в приложении</li></ul>
     </div>
     <div class="devices">
-      <div class="set">
-        <img src="tv-assets/connected.png?v=26" width="1920" height="1080" fetchpriority="high" alt="x-tun на Android TV с включённым VPN для YouTube">
-      </div>
+      <picture class="set">
+        <source type="image/webp" srcset="tv-assets/stand-640.webp 640w, tv-assets/stand-1080.webp 1080w, tv-assets/stand-1600.webp 1600w" sizes="(max-width: 800px) min(76.5vw, 570px), (max-width: 1000px) 40vw, min(43vw, 564px)">
+        <img src="tv-assets/stand.png" width="960" height="604" fetchpriority="high" alt="x-tun на Android TV с включённым VPN для YouTube">
+      </picture>
       <div class="iphone">
         <img class="ios-screen" src="android-assets/iphone.jpg" width="1320" height="2868" alt="x-tun на iPhone с подключённым VPN">
         <img class="rim" src="android-assets/iphone-frame.webp" width="977" height="2000" alt="">
