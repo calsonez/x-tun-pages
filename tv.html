@@ -10,19 +10,18 @@
 <link rel="alternate" hreflang="en" href="tv_en.html">
 <link rel="icon" href="android-assets/icon.png">
 <link rel="stylesheet" href="android-assets/site.css">
-<link rel="stylesheet" href="tv-assets/tv.css?v=room1">
+<link rel="stylesheet" href="tv-assets/tv.css?v=front1">
 <script src="android-assets/copy.js" defer></script>
 <script src="tv-assets/guide.js" defer></script>
 </head>
 <body>
-<picture>
-  <source media="(max-width: 800px)" srcset="tv-assets/room-small.jpg">
-  <img class="room" src="tv-assets/room.jpg"
-     srcset="tv-assets/room-small.jpg 1600w, tv-assets/room.jpg 3000w"
-     sizes="(max-width: 1050px) 1050px, 100vw"
-     width="3000" height="2000" fetchpriority="high"
-     alt="Гостиная с телевизором на стене. В x-tun включён VPN для YouTube.">
-</picture>
+<div class="room-scene">
+  <div class="room-frame">
+    <img class="room" src="tv-assets/room-front.jpg" width="1672" height="941" fetchpriority="high" alt="">
+    <img class="tv-display" src="tv-assets/connected.png?v=26" width="1920" height="1080" fetchpriority="high"
+         alt="На телевизоре открыт x-tun. VPN для YouTube включён.">
+  </div>
+</div>
 <div class="tv-cover">
 <header class="bar frame"><a href="index.html" class="brand"><img src="android-assets/icon.png" width="40" height="40" alt="">x-tun</a><nav aria-label="Навигация"><a href="android.html">Android</a><a href="ios.html">iPhone</a><a href="support.html">Поддержка</a><a class="lang" href="tv_en.html" hreflang="en">English</a></nav></header>
 <section class="frame hero">
