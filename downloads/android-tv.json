@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.19",
+  "versionCode": 34,
+  "versionName": "1.0.20",
   "packageName": "com.xtun.app",
-  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.19.apk",
-  "sha256": "90a40e2f538a1dd86e0116ffd2effd544ad356d6aae87d00a9b55860b0d2cc79",
-  "sizeBytes": 14059227,
-  "notes": "Добавлена поддержка автоматической смены сервера на ТВ. Если интернет работает, а VPN-сервер не отвечает, x-tun может запросить другой сервер при подключении или во время просмотра YouTube."
+  "url": "https://x-tun.net/downloads/x-tun-tv-1.0.20.apk",
+  "sha256": "35d5ab5fc520ff6120297d42e9166efb21e89006c0fb2573e4c8b42bbbc8fd9c",
+  "sizeBytes": 14060723,
+  "notes": "Улучшили диагностику работы приложения на ТВ и отслеживание этапов оплаты по QR-коду."
 }
